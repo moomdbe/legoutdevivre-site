@@ -674,7 +674,7 @@ input::placeholder,textarea::placeholder{color:#8A7B6E}
     var label = days[selDay].label, h = hh(selSlot);
     var cab = mode === 'cabinet';
     var msg = 'Bonjour, je souhaite réserver une séance ' + (cab ? 'au cabinet à Paris' : 'par téléphone') + ' le ' + label + ' à ' + h + '.';
-    $('#done-summary').textContent = (cab ? 'Séance au cabinet à Paris, ' : 'Séance par téléphone, ') + label + ' à ' + h + '. Envoyez-moi la demande : je confirme le créneau' + (cab ? ' et le lieu (Centre Sésame ou Terapya)' : '') + ' par retour.';
+    $('#done-summary').textContent = (cab ? 'Séance au cabinet à Paris, ' : 'Séance par téléphone, ') + label + ' à ' + h + '. Envoyez-moi la demande : je confirme le créneau' + (cab ? ' et le lieu (Terapya)' : '') + ' par retour.';
     $('#done-wa').href = 'https://wa.me/33637473843?text=' + encodeURIComponent(msg);
     $('#done-mail').href = 'mailto:mohamed.belkoura@gmail.com?subject=' + encodeURIComponent('Demande de séance') + '&body=' + encodeURIComponent(msg);
     $('#agenda-pick').hidden = true;
