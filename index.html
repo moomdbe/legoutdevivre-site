@@ -53,6 +53,8 @@
 @media(min-width:760px){.brm{display:none}}@media(max-width:759px){.sep,.brm,.pad{display:none}}
 @media(max-width:759px){.band{flex-direction:column;align-items:center;gap:8px!important}}
 @media(max-width:759px){#approche{padding-top:116px!important;padding-bottom:120px!important}#approche>div:last-child>div:last-child>[data-reveal]{padding:34px 0!important}#approche>div:last-child{row-gap:56px!important}#approche>div:last-child>div:first-child{align-items:center!important;text-align:center!important;gap:18px!important}#approche h2{text-wrap:balance}}
+/* rythme vertical mobile : 116/120 par section, 18 titre, 56 titre→contenu */
+@media(max-width:759px){section:not(:first-of-type):not(.photo-bottom){padding-top:116px!important;padding-bottom:120px!important}[data-reveal]:has(>h2){gap:18px!important}section:has(.modes)>div>[data-reveal]:first-child{margin-bottom:56px!important}#ressources>div,#faq>div{gap:56px!important}#rdv>div,section:has(img[src*="insta-1"])>div{row-gap:56px!important}}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:#F6F0E6;color:#2A211C;font-family:'Jost',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 *{box-sizing:border-box}
