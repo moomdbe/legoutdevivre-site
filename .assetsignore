@@ -1,2 +1,9 @@
 .git
 .claude
+worker
+wrangler.jsonc
+netlify.toml
+README.md
+.assetsignore
+node_modules
+.wrangler
